@@ -46,7 +46,7 @@ If it cannot tell, it says so. It uses written rules, not a chatbot, so the same
 
 ## Does it work?
 
-A tester said that Pixie read several of their messages and only answered "looks clear". They were right. So I wrote 88 new chats, some with something missing and some without, and ran the old and the new version on them.
+A tester said that Pixie read several of their messages and only answered "looks clear". They were right. After the fix, the old and the new version were both run on 88 new made-up chats, some with something missing and some without.
 
 | | Before | After |
 |---|---|---|
