@@ -2,6 +2,8 @@
 
 # Pixie Dust
 
+**So that "ok" is not the only reply to your three questions.**
+
 A Chrome extension for WhatsApp Web that notices what a message left out, before it turns into ten more messages.
 
 ![Pixie Dust in use](pictures/demo.gif)
